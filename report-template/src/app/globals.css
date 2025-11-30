@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Print-friendly styles for PDF export */
+@media print {
+  body {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  
+  /* Avoid page breaks inside important elements */
+  .print-avoid-break {
+    break-inside: avoid;
+  }
+  
+  /* Force new page before element */
+  .print-page-break {
+    break-before: page;
+  }
+  
+  /* Hide non-essential elements in print */
+  .print-hidden {
+    display: none !important;
+  }
+}
+
+/* Custom chart styling */
+.recharts-wrapper {
+  font-family: inherit;
+}
+
+.recharts-text {
+  fill: currentColor;
+}
+
